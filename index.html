@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>button Trans</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <h1>click The Button
+        <hr>
+    </h1>
+    
+    
+    
+       <div class="game_area" style="display: none;">
+        <div class="hi_div">
+            <div class="score-display">Your score : 0</div>
+        <div class="status-text">💔 Your live!</div>
+                   <P class="Gameover" style="display: none;">❌ Game Over! Click Restart to play again.</P>
+         <p class="message_click">"!Click The Start Button"</p>
+        <div class="basket">
+            <img src="—Pngtree—daily cartoon basket clipart_5805034.png" alt="Basket" class="basket-img">
+        </div>
+    </div>
+       </div>
+        <div class="perent_contenner" style="display: none;"> 
+      
+    <div class="botton_reaction1 btn">
+        <button type="submit" class="btn1 cour">Start Game</button>
+    </div>
+    <div class="botton_reaction2 btn">
+        <button type="submit" class="btn2 cour">Pause/Resume</button>
+    </div>
+    <div class="botton_reaction3 btn">
+        <button type="submit" class="btn3 cour">Reset</button>
+    </div>
+    <div class="botton_reaction4 btn">
+        <button type="submit" class="btn4 cour">Change Theme</button>
+    </div>
+    <div class="botton_reaction5 btn">
+        <button type="submit" class="btn5 cour">Scoreboard</button>
+    </div>
+    <div class="botton_reaction6 btn">
+        <button type="submit" class="btn6 cour">Instructions</button>
+    </div>
+    </div>
+                      <div class="message">
+                    <h2>🟢 Welcome to Catch the Ball!</h2>
+                    <p class="paregareph">Move the basket to catch falling balls <br>
+                          Each ball = +1 point. <br>Miss 3 and the game ends!<br>
+                                 Click Start Game to begin 🎮</p>
+                                 <button type="submit" class="okbtn">ok</button>
+                </div> 
+                <section class="Scoreboard-section"style="display: none;">
+                          <div class="icon_div"><i class="fa-solid fa-xmark"></i></div>
+                      <div class="popup-score">
+                         <h3 class="score1 h3"> 🧮Your score : 0</h3>
+                         <h3 class="score2 h3">🚀 High score : 00</h3>
+                         <h3 class="score3 h3">⚡ speed : 0</h3>
+                         <h3 class="score4 h3">💔 live :0</h3>
+                         <div class="music_range">
+                            🎵
+                            <i class="fa-solid fa-volume-high"></i>
+                           <input type="range" id="music" min="0" max="100"  step="1">
+
+                            <input type="checkbox" name="checkbox" id="checkbox">
+                         </div>
+                         <div class="close_btn">
+                            <button type="button"class="Resume-inn">Resume</button>
+                         </div>
+                      </div>             
+                </section> 
+                <div class="instrctution-perent" style="display: none;">
+                    <div class="instructionpop">
+                    <p class="text">🪄 Goal: Catch as many falling balls as you can with your basket!<br>
+<span>🕹️ Controls:</span><br>
+➤ Move your basket left or right using arrow keys (or A/D).<br>
+<span>⚡ Scoring:</span><br>
+➤ Each caught ball gives you +1 point.<br>
+➤ Miss a ball — you lose a life.<br>
+<span>🔥 Speed Boost:</span><br>
+➤ Every 5 points, the balls fall a little faster!<br>
+➤ Keep your eyes sharp — it gets tricky!<br>
+<span>💔 Game Over:</span><br>
+➤ When you run out of lives, the game ends.<br>
+➤ Click Restart to try again and beat your high score!</p>
+                              <h5>💡 Tip: Turn on background music for more fun — the rhythm helps your timing!</h5>
+                            <input type="button" id="instruction" value="Got it! Let's Play 🚀">
+                            </div>
+
+                </div>
+                    <script src="javascrpt.js"></script>
+</body>
+</html>
